@@ -1,10 +1,9 @@
-# Welcome to the citizenos-fe wiki!
+# Configuration
 
+## Branding
 
-## Configuration
+Citizen OS FE branding is done creating a `public/config/styles/local.css` file and overriding existing style. This enables you to change logos and color scheme.
 
-### Branding
+More info: 
 
-Branding is done creating a `public/config/styles/local.css` file and overriding existing style. This enables you to change logos and color scheme.
-
-More info: https://github.com/citizenos/citizenos-fe/blob/master/public/config/README.md
+* https://github.com/citizenos/citizenos-fe/blob/master/public/config/README.md
