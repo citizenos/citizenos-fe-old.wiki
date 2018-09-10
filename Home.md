@@ -2,8 +2,8 @@
 
 ## Branding
 
-Citizen OS FE branding is done creating a `public/config/styles/local.css` file and overriding existing style. This enables you to change logos and color scheme.
+Customizing Citizen OS FE layout is done by creating a `public/config/styles/local.css` file and overriding existing style definitions. This enables you to change logos and color scheme.
 
-More info: 
+Details:
 
 * https://github.com/citizenos/citizenos-fe/blob/master/public/config/README.md
